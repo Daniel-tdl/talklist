@@ -1,0 +1,10 @@
+build
+.gradle
+.git
+.gitignore
+*.md
+.vscode
+.idea
+logs
+composer
+mockserver
